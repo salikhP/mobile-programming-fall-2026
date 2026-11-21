@@ -33,3 +33,6 @@ Thumbs.db
 .env
 .env.*
 
+
+# Android machine-specific SDK location
+**/local.properties
